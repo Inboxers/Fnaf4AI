@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/26b11657-bb11-4cc9-b423-96648e5b88cf
+
 ﻿# FNaF 4 Local Vision + Audio AI Agent
 
 A real-time autonomous agent that plays **Five Nights at Freddy's 4** using a local multimodal LLM Tested With (`Qwen4 35B + mmproj` via `llama.cpp` server), shadow-lifted screen capture (`mss`), and Windows WASAPI loopback sub-bass audio detection (`pyaudiowpatch`).
