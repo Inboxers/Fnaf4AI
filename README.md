@@ -1,6 +1,8 @@
 
 
+Night 2 test run.
 https://github.com/user-attachments/assets/26b11657-bb11-4cc9-b423-96648e5b88cf
+I died in this run but the AI did win after some tries.
 
 ﻿# FNaF 4 Local Vision + Audio AI Agent
 
