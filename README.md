@@ -21,7 +21,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-1. Start `llama-server` on `http://localhost:8080` with a multimodal vision model (`model: "qwen4-agent"`).
+1. Start `llama-server` on `http://localhost:8080` with a multimodal vision model (`model: "Qwen4 35B"`).
 2. Open **Five Nights at Freddy's 4** (`16:9` window) and enter the bedroom.
 3. Run:
 ```powershell
