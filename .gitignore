@@ -1,0 +1,6 @@
+﻿.venv/
+.fnaf-venv/
+__pycache__/
+*.pyc
+debug_frame.jpg
+.env

@@ -1,0 +1,6 @@
+﻿mss
+pillow
+requests
+keyboard
+pyaudiowpatch
+numpy
