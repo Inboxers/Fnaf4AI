@@ -4,7 +4,7 @@ import keyboard, mss, numpy as np, pyaudiowpatch as pyaudio, requests
 from PIL import Image
 
 API_URL = "http://localhost:8080/v1/chat/completions"
-MODEL_NAME = "qwen4-agent"
+MODEL_NAME = "Use Your Own Vision Model"
 BREATHING_THRESHOLD = 0.0285
 BED_STATIC_THRESHOLD = 0.0060
 
